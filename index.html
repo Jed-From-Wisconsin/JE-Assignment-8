@@ -3,23 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Justinian I | Home</title>
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     <header class="header">
-        <h2 class="logo">My Website</h2>
+        <h2 class="logo">Emperor Justinian I Memorial Page</h2>
 
         <nav class="navbar">
-            <a href="index.html">Home</a>
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="deeds.html">Deeds</a>
+            <a href="legacy.html">Legacy</a>
         </nav>
+        <div class="audio-player">
+            <audio aria-label="Immersive audio" controls autoplay loop>
+                <source src="media/ImmersiveAudio.mp3" type="audio/mpeg"> Your browser does not support the audio element.
+            </audio>
+        </div>
     </header>
     <main>
         <div class="container">
-            <div id="outer">
-                <div id="introductory"></div>
-                <div id="item2"></div>
-                <div id="item3"></div>
+            <h1 class="page-title">HOME PAGE</h1>
+            <div id="home-grid">
+                <div id="introduction-card">
+                    <div class="inner-grid">
+                        <div class="intro-text">
+                            <h2>A defining ruler of Byzantium</h2>
+                            <p>Justinian I ruled the Eastern Roman Empire from 527 to 565. His reign reshaped imperial law, architecture, and the reach of the empire.</p>
+                            <p>Among a long line of Roman Emperors, Justinian is remembered as one of the most influential.</p>
+                            <p>Explore this website to learn more about his life and reign.</p>
+                        </div>
+                        <div class="intro-image">
+                            <img class="framed-image" src="images/Justinian.PNG" alt="Portrait of Justinian I" />
+                        </div>
+                    </div>
+                </div>
+                <div id="deeds-card">
+                    <h2>His deeds</h2>
+                    <p>Explore the campaigns, laws, and building projects associated with Justinian's reign.</p>
+                    <a class="card-link" href="deeds.html">Discover his deeds</a>
+                </div>
+                <div id="legacy-card">
+                    <h2>His legacy</h2>
+                    <p>See how Justinian's rule continued to influence Byzantine history and beyond.</p>
+                    <a class="card-link" href="legacy.html">Explore his legacy</a>
+                </div>
             </div>
         </div>
 
